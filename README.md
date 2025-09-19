@@ -2,17 +2,6 @@
 
 
 
-## Download
-
-```sh
-$ NOT DONE YET
-```
-
-## Install
-
-```sh
-$ NOT DONE YET
-```
 
 ## Vision of cocos2d-console
 
